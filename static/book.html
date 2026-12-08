@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Slotwise | Book a session</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body data-page="book">
+    <header class="public-header">
+      <a class="brand" href="/book"
+        ><span class="brand-mark">S</span> slotwise<span class="brand-dot">.</span></a
+      ><a class="subtle" href="/admin">Studio sign in ↗</a>
+    </header>
+    <main class="public-main">
+      <aside class="public-intro">
+        <div class="eyebrow">YOUR TIME, WELL SPENT.</div>
+        <h1>Make time<br />for what <em>matters.</em></h1>
+        <p>
+          Book a session with our studio in just a few steps. Choose the service and time that work
+          for you.
+        </p>
+        <div class="intro-details">
+          <div>
+            <span>01</span>
+            <div>
+              <strong>Choose a service</strong><small>Find the right session for you.</small>
+            </div>
+          </div>
+          <div>
+            <span>02</span>
+            <div>
+              <strong>Pick your time</strong><small>Live availability, no guesswork.</small>
+            </div>
+          </div>
+          <div>
+            <span>03</span>
+            <div><strong>You're booked</strong><small>Get your confirmation instantly.</small></div>
+          </div>
+        </div>
+        <div class="public-foot">
+          Monday – Saturday · 09:00–18:00<br /><span id="public-tz"></span>
+        </div>
+      </aside>
+      <section class="booking-card">
+        <div class="eyebrow">ONLINE BOOKING</div>
+        <h2>Book an appointment</h2>
+        <p class="muted">All times are shown in the studio's local timezone.</p>
+        <div id="booking-widget">
+          <div class="empty" role="status">Loading booking options…</div>
+        </div>
+      </section>
+    </main>
+    <footer class="public-footer">
+      Slotwise · Appointment studio <span>Simple scheduling. Better days.</span>
+    </footer>
+    <div id="toast" role="status" class="toast" hidden></div>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Slotwise | Studio dashboard</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body data-page="admin">
+    <section id="login" class="login-shell" hidden>
+      <div class="login-card">
+        <a class="brand" href="/book"
+          ><span class="brand-mark">S</span> slotwise<span class="brand-dot">.</span></a
+        >
+        <div class="eyebrow">STUDIO WORKSPACE</div>
+        <h1>Welcome back.</h1>
+        <p class="muted">Sign in to manage your schedule and clients.</p>
+        <form id="login-form">
+          <label
+            >Password<input
+              type="password"
+              name="password"
+              autocomplete="current-password"
+              required /></label
+          ><button class="primary wide">Sign in <span>→</span></button>
+          <p id="login-error" class="error" role="alert"></p>
+        </form>
+        <a class="subtle" href="/book">← Customer booking page</a>
+      </div>
+    </section>
+    <div id="workspace" class="workspace" hidden>
+      <aside class="sidebar">
+        <a class="brand" href="/admin"
+          ><span class="brand-mark">S</span> slotwise<span class="brand-dot">.</span></a
+        >
+        <div class="studio">
+          <div class="studio-avatar">ST</div>
+          <div><strong>Studio workspace</strong><small>Appointment management</small></div>
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav id="navigation">
+          <button data-view="overview" class="selected"><span>◫</span> Overview</button
+          ><button data-view="appointments"><span>▦</span> Appointments</button
+          ><button data-view="calendar"><span>▤</span> Calendar</button
+          ><button data-view="customers"><span>◎</span> Customers</button
+          ><button data-view="services"><span>◇</span> Services</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="nav-link" href="/book" target="_blank" rel="noopener">↗ Booking page</a
+          ><button id="logout" class="nav-link">⇥ Sign out</button>
+          <div class="profile">
+            <div class="studio-avatar profile-avatar">AD</div>
+            <div><strong>Administrator</strong><small>Studio owner</small></div>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <span class="muted">Workspace</span> / <strong id="breadcrumb">Overview</strong>
+          </div>
+          <div class="top-actions">
+            <span class="live"><i></i> Local workspace</span
+            ><button class="primary" id="new-booking">＋ New appointment</button>
+          </div>
+        </header>
+        <div id="content" class="content" aria-live="polite"></div>
+      </main>
+    </div>
+    <dialog id="modal">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="icon-button" aria-label="Close">×</button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <div id="toast" role="status" class="toast" hidden></div>
+  </body>
+</html>
